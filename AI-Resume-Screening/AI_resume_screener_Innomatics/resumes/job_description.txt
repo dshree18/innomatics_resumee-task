@@ -1,0 +1,33 @@
+Job Title: Data Scientist
+
+Company: TechCorp Analytics Pvt. Ltd.
+
+About the Role:
+We are looking for a skilled Data Scientist to join our growing analytics team.
+You will work on building machine learning models, analyzing large datasets,
+and delivering data-driven insights to business stakeholders.
+
+Required Skills:
+- Python (mandatory)
+- Machine Learning (Scikit-learn, XGBoost, etc.)
+- Deep Learning (TensorFlow or PyTorch)
+- Data Analysis & Visualization (Pandas, NumPy, Matplotlib, Seaborn)
+- SQL & Database querying
+- Statistics & Probability
+- Model Evaluation & Hyperparameter Tuning
+- Feature Engineering
+
+Good to Have:
+- Natural Language Processing (NLP)
+- MLOps / Model Deployment (Flask, FastAPI, Docker)
+- Cloud Platforms (AWS, GCP, Azure)
+- Big Data tools (Spark, Hadoop)
+- Git & Version Control
+
+Experience Required:
+- Minimum 1-2 years of experience in data science or related field
+- OR strong academic/project-based experience for freshers
+
+Education:
+- B.Tech / B.E. / M.Tech in Computer Science, Data Science, Statistics, or related field
+- OR equivalent practical experience

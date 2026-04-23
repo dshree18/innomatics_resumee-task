@@ -1,0 +1,243 @@
+[
+  {
+    "candidate_name": "Priya Sharma",
+    "candidate_type": "Strong",
+    "extracted_profile": {
+      "skills": [
+        "Python",
+        "SQL",
+        "R",
+        "Scikit-learn",
+        "XGBoost",
+        "LightGBM",
+        "TensorFlow",
+        "PyTorch",
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "Seaborn",
+        "Plotly",
+        "NLTK",
+        "spaCy",
+        "Hugging Face Transformers",
+        "FastAPI",
+        "Flask",
+        "Docker",
+        "MLflow",
+        "AWS",
+        "GCP",
+        "PySpark",
+        "Hadoop",
+        "Git",
+        "Jupyter",
+        "VS Code",
+        "Airflow"
+      ],
+      "experience_years": "1.5 years",
+      "tools": [
+        "Scikit-learn",
+        "XGBoost",
+        "FastAPI",
+        "Docker",
+        "PySpark",
+        "Tableau",
+        "Git",
+        "Jupyter",
+        "VS Code",
+        "Airflow",
+        "MLflow"
+      ],
+      "education": [
+        "M.Tech in Data Science",
+        "B.Tech in Computer Science"
+      ],
+      "domain_experience": [
+        "Recommendation Engine",
+        "Fraud Detection",
+        "Churn Prediction",
+        "Sentiment Analysis",
+        "House Price Prediction",
+        "Customer Segmentation"
+      ]
+    },
+    "matching_result": {
+      "matched_skills": [
+        "Python",
+        "Scikit-learn",
+        "XGBoost",
+        "TensorFlow",
+        "PyTorch",
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "Seaborn",
+        "SQL",
+        "FastAPI",
+        "Docker",
+        "Git"
+      ],
+      "missing_skills": [
+        "Machine Learning",
+        "Data Analysis & Visualization",
+        "Statistics & Probability",
+        "Model Evaluation & Hyperparameter Tuning",
+        "Feature Engineering"
+      ],
+      "bonus_skills": [
+        "R",
+        "LightGBM",
+        "Plotly",
+        "NLTK",
+        "spaCy",
+        "Hugging Face Transformers",
+        "MLflow",
+        "AWS",
+        "GCP",
+        "PySpark",
+        "Hadoop",
+        "Jupyter",
+        "VS Code",
+        "Airflow",
+        "Tableau"
+      ]
+    },
+    "score_result": {
+      "score": 85,
+      "grade": "Excellent"
+    },
+    "explanation": {
+      "summary": "The candidate received an excellent score of 85 due to their strong technical skills in Python, Scikit-learn, XGBoost, TensorFlow, and PyTorch, as well as their experience in domains like Recommendation Engine and Sentiment Analysis. However, they lack skills in Machine Learning, Data Analysis & Visualization, and Statistics & Probability.",
+      "strengths": "The candidate excels in skills like Python, Scikit-learn, XGBoost, TensorFlow, PyTorch, Pandas, NumPy, Matplotlib, Seaborn, SQL, FastAPI, and Docker, with a strong educational background in Data Science and Computer Science",
+      "weaknesses": "The candidate is missing skills in Machine Learning, Data Analysis & Visualization, Statistics & Probability, Model Evaluation & Hyperparameter Tuning, and Feature Engineering",
+      "recommendation": "Shortlist"
+    }
+  },
+  {
+    "candidate_name": "Rahul Verma",
+    "candidate_type": "Average",
+    "extracted_profile": {
+      "skills": [
+        "Python",
+        "SQL",
+        "Scikit-learn",
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "regression",
+        "classification"
+      ],
+      "experience_years": "6 months",
+      "tools": [
+        "Excel",
+        "Power BI",
+        "Jupyter Notebook",
+        "Git"
+      ],
+      "education": "B.Tech in Information Technology",
+      "domain_experience": [
+        "Data Analysis",
+        "Machine Learning"
+      ]
+    },
+    "matching_result": {
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "Scikit-learn",
+        "Pandas",
+        "NumPy",
+        "Matplotlib"
+      ],
+      "missing_skills": [
+        "Machine Learning",
+        "Deep Learning",
+        "Data Analysis & Visualization",
+        "Statistics & Probability",
+        "Model Evaluation & Hyperparameter Tuning",
+        "Feature Engineering",
+        "XGBoost",
+        "TensorFlow",
+        "PyTorch",
+        "Seaborn",
+        "Database querying"
+      ],
+      "bonus_skills": [
+        "Excel",
+        "Power BI",
+        "Jupyter Notebook",
+        "Git",
+        "regression",
+        "classification"
+      ]
+    },
+    "score_result": {
+      "score": 40,
+      "grade": "Average"
+    },
+    "explanation": {
+      "summary": "The candidate received an average score of 40 due to their limited experience and missing key skills required for the Data Scientist role, despite having a strong foundation in Python, SQL, and data analysis tools like Pandas and NumPy. Their score reflects the need for additional skills and experience to meet the job requirements.",
+      "strengths": "The candidate has skills in Python, SQL, Scikit-learn, Pandas, NumPy, and Matplotlib, as well as experience in data analysis and machine learning, and proficiency in tools like Excel, Power BI, Jupyter Notebook, and Git",
+      "weaknesses": "The candidate lacks essential skills like Machine Learning, Deep Learning, Data Analysis & Visualization, Statistics & Probability, Model Evaluation & Hyperparameter Tuning, Feature Engineering, XGBoost, TensorFlow, and PyTorch, and has limited experience of only 6 months",
+      "recommendation": "Consider"
+    }
+  },
+  {
+    "candidate_name": "Amit Gupta",
+    "candidate_type": "Weak",
+    "extracted_profile": {
+      "skills": [
+        "Microsoft Excel",
+        "MS Word",
+        "PowerPoint",
+        "Basic internet browsing",
+        "Tally ERP"
+      ],
+      "experience_years": "1 year",
+      "tools": [
+        "Microsoft Excel",
+        "Tally ERP"
+      ],
+      "education": "B.Com in Commerce, Delhi University \u2014 2022 | 60%",
+      "domain_experience": [
+        "Sales",
+        "Event Management",
+        "Accounting"
+      ]
+    },
+    "matching_result": {
+      "matched_skills": [],
+      "missing_skills": [
+        "Python",
+        "Machine Learning",
+        "Deep Learning",
+        "Data Analysis & Visualization",
+        "SQL & Database querying",
+        "Statistics & Probability",
+        "Model Evaluation & Hyperparameter Tuning",
+        "Feature Engineering",
+        "Natural Language Processing",
+        "MLOps / Model Deployment",
+        "Cloud Platforms",
+        "Big Data tools",
+        "Git & Version Control"
+      ],
+      "bonus_skills": [
+        "Microsoft Excel",
+        "MS Word",
+        "PowerPoint",
+        "Basic internet browsing",
+        "Tally ERP"
+      ]
+    },
+    "score_result": {
+      "score": 0,
+      "grade": "Poor"
+    },
+    "explanation": {
+      "summary": "The candidate received a score of 0 due to a significant lack of required skills for the Data Scientist role, with their skills primarily focused on Microsoft Office and accounting tools. Their experience and education do not align with the job requirements, resulting in a poor grade.",
+      "strengths": "The candidate has skills in Microsoft Excel, MS Word, PowerPoint, and Tally ERP, which could be beneficial in certain administrative or accounting roles.",
+      "weaknesses": "The candidate is missing essential skills such as Python, Machine Learning, Deep Learning, Data Analysis & Visualization, and SQL & Database querying, which are crucial for the Data Scientist position.",
+      "recommendation": "Reject"
+    }
+  }
+]

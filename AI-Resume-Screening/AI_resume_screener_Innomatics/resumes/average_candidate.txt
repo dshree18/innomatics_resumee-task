@@ -1,0 +1,27 @@
+Name: Rahul Verma
+Email: rahul.verma@email.com
+LinkedIn: linkedin.com/in/rahulverma
+
+EDUCATION:
+- B.Tech in Information Technology, VIT Vellore — 2023 | CGPA: 7.6/10
+
+EXPERIENCE:
+Data Analyst Intern — Infosys (May 2023 – Nov 2023) | 6 months
+- Performed data cleaning and EDA using Python and Pandas
+- Built basic classification models using Scikit-learn
+- Created reports in Excel and Power BI
+
+SKILLS:
+- Languages: Python, SQL (basic)
+- ML: Scikit-learn, basic understanding of regression and classification
+- Data: Pandas, NumPy, Matplotlib
+- Tools: Excel, Power BI, Jupyter Notebook, Git (basic)
+
+PROJECTS:
+1. Titanic Survival Prediction — Logistic Regression on Kaggle dataset (Scikit-learn)
+2. Sales Analysis Dashboard — Power BI report on retail dataset
+3. Movie Recommendation — Basic collaborative filtering using Python
+
+CERTIFICATIONS:
+- Coursera: Machine Learning by Andrew Ng (in progress)
+- NPTEL: Python for Data Science
